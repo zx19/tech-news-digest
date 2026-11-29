@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "count": 15,
   "items": [
     {
@@ -26,9 +26,9 @@
     },
     {
       "rank": 3,
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "desc": "Dear friends of Heretic, as foreshadowed a while ago, my journey has now come to an end. Unfortunately, this includes my work on Heretic, which has meant so much to me. I sincerely regret the incon...",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "desc": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -37,9 +37,9 @@
     },
     {
       "rank": 4,
-      "title": "Audible removes download option for purchased audiobooks",
-      "url": "https://consumerrights.wiki/w/audible_removes_download_option_for_purchased_audiobooks",
-      "desc": "Audible removed the direct audiobook download option from its US website. Its help now names Cloud Player streaming and the Windows app AudibleSync.",
+      "title": "Your family should have a shared two-factor authentication code",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -48,9 +48,9 @@
     },
     {
       "rank": 5,
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "desc": "",
+      "title": "Google account banned due to Gemini usage",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "desc": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Gett",
       "tag": "AI/ML",
       "sources": [
         "hackernews"
@@ -59,9 +59,9 @@
     },
     {
       "rank": 6,
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "desc": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "desc": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose ",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -70,10 +70,10 @@
     },
     {
       "rank": 7,
-      "title": "Loom seamlessly combines weaving, knitting and braiding",
-      "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-      "desc": "By re-envisioning weaving, knitting and braiding as a series of yarn twisting processes, researchers built a machine that can switch between them and create novel shapes.",
-      "tag": "AI/ML",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "desc": "",
+      "tag": "语言/框架",
       "sources": [
         "hackernews"
       ],
@@ -81,8 +81,8 @@
     },
     {
       "rank": 8,
-      "title": "So, I rewrote my game in C3",
-      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3",
+      "title": "Knuth: Moratorium on Bug Reports",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -92,10 +92,10 @@
     },
     {
       "rank": 9,
-      "title": "Hard Drive pricing has gotten bad",
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up",
+      "title": "Go proposal tracker",
+      "url": "https://antonz.org/go-proposals",
       "desc": "",
-      "tag": "综合",
+      "tag": "语言/框架",
       "sources": [
         "lobsters"
       ],
@@ -103,9 +103,9 @@
     },
     {
       "rank": 10,
-      "title": "Objections to .php application being published on ICANN site",
-      "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
-      "desc": "",
+      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
+      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
+      "desc": "Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (o",
       "tag": "综合",
       "sources": [
         "lobsters"
@@ -114,8 +114,8 @@
     },
     {
       "rank": 11,
-      "title": "Why optimistic updates are corrosive",
-      "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive",
+      "title": "Atari Homebrew Awards Cancelled",
+      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -125,10 +125,10 @@
     },
     {
       "rank": 12,
-      "title": "A story about Minecraft, Bukkit, and the GPL",
-      "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl",
+      "title": "BugStage - Git web server and discussions board for single-maintainers",
+      "url": "https://bugstage.dev",
       "desc": "",
-      "tag": "综合",
+      "tag": "AI/ML",
       "sources": [
         "lobsters"
       ],
@@ -136,14 +136,14 @@
     },
     {
       "rank": 13,
-      "title": "[GitHub] fxceless/victory-fork",
-      "url": "https://github.com/fxceless/victory-fork",
-      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "tag": "综合",
+      "title": "[GitHub] alesha-pro/llm.asm",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "tag": "AI/ML",
       "sources": [
         "github"
       ],
-      "score": 45.1
+      "score": 45.6
     },
     {
       "rank": 14,
@@ -154,18 +154,18 @@
       "sources": [
         "github"
       ],
-      "score": 44.5
+      "score": 45.4
     },
     {
       "rank": 15,
-      "title": "[GitHub] nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish",
+      "title": "[GitHub] fxceless/victory-fork",
+      "url": "https://github.com/fxceless/victory-fork",
+      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
       "tag": "综合",
       "sources": [
         "github"
       ],
-      "score": 43.5
+      "score": 45.2
     }
   ]
 }
