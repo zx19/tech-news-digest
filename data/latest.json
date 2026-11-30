@@ -1,34 +1,36 @@
 {
-  "date": "2026-11-29",
-  "count": 15,
+  "date": "2026-11-30",
+  "count": 13,
   "items": [
     {
       "rank": 1,
-      "title": "[GitHub] Marvisak/VIctory",
-      "url": "https://github.com/marvisak/victory",
-      "desc": "An attempt at running GTA VI on PC",
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "github"
+        "lobsters",
+        "hackernews"
       ],
-      "score": 50.0
+      "score": 56.0
     },
     {
       "rank": 2,
-      "title": "[GitHub] trustno1-coder/VIctory-NVIDIA",
-      "url": "https://github.com/trustno1-coder/victory-nvidia",
-      "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats pan",
-      "tag": "语言/框架",
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "desc": "How we traced intermittent nginx throughput drops to cgroup memory pressure and contributed a patch to the Linux kernel.",
+      "tag": "综合",
       "sources": [
-        "github"
+        "lobsters",
+        "hackernews"
       ],
-      "score": 50.0
+      "score": 56.0
     },
     {
       "rank": 3,
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "desc": "Antigravity CLI Version 1.5.17 (regressed vs 1.5.16) Environment Context OS: Linux x86_64 (Fedora 45) Shell: bash Terminal Emulator: not applicable (reproduced via headless agy acp stdio client) Ru...",
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "desc": "&quot;Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings&quot;",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -37,10 +39,10 @@
     },
     {
       "rank": 4,
-      "title": "Your family should have a shared two-factor authentication code",
-      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code",
-      "desc": "",
-      "tag": "综合",
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/quixiai/nvdriver",
+      "desc": "Contribute to QuixiAI/nvdriver development by creating an account on GitHub.",
+      "tag": "语言/框架",
       "sources": [
         "hackernews"
       ],
@@ -48,9 +50,9 @@
     },
     {
       "rank": 5,
-      "title": "Google account banned due to Gemini usage",
-      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
-      "desc": "I’ve been a Gmail user for close to twenty years, and a Google user almost since its inception. This shit absolutely terrifies me about using Gemini and the Family Sharing aspects of the plan(s). Gett",
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev",
+      "desc": "An LLM writes 97% of a language model",
       "tag": "AI/ML",
       "sources": [
         "hackernews"
@@ -59,9 +61,9 @@
     },
     {
       "rank": 6,
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "desc": "Ozaki scheme II emulates FP64 matrix products with INT8 ones through residues modulo pairwise coprime moduli, and variants for FP8 and FP4 have followed. We treat these schemes as one family and pose ",
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -70,10 +72,10 @@
     },
     {
       "rank": 7,
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "desc": "",
-      "tag": "语言/框架",
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "desc": "Dario Amodei is the CEO of Anthropic, a public benefit corporation dedicated to building AI systems that are steerable, interpretable and safe.",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -81,8 +83,8 @@
     },
     {
       "rank": 8,
-      "title": "Knuth: Moratorium on Bug Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com/2026",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -92,10 +94,10 @@
     },
     {
       "rank": 9,
-      "title": "Go proposal tracker",
-      "url": "https://antonz.org/go-proposals",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
       "desc": "",
-      "tag": "语言/框架",
+      "tag": "AI/ML",
       "sources": [
         "lobsters"
       ],
@@ -103,9 +105,9 @@
     },
     {
       "rank": 10,
-      "title": "I wrote a (free) book on Quantum Computing for Software Engineers",
-      "url": "https://leanpub.com/quantum-computing-for-software-engineers",
-      "desc": "Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (o",
+      "title": "Post-quantum cryptography is breaking government censors",
+      "url": "https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "lobsters"
@@ -114,58 +116,36 @@
     },
     {
       "rank": 11,
-      "title": "Atari Homebrew Awards Cancelled",
-      "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled",
+      "title": "封号靠大 V 捞人、涨价靠用户抓包，Google 把 AI 编程用户惹毛了",
+      "url": "https://www.infoq.cn/article/vvgey0mx14ae87yev4pk",
       "desc": "",
-      "tag": "综合",
+      "tag": "AI/ML",
       "sources": [
-        "lobsters"
+        "infoq_cn"
       ],
-      "score": 47.0
+      "score": 45.5
     },
     {
       "rank": 12,
-      "title": "BugStage - Git web server and discussions board for single-maintainers",
-      "url": "https://bugstage.dev",
+      "title": "年烧百万美元后的多 Agent 大撤退：为什么这位前谷歌架构师年初鼓吹“裁员 50%”，年底却亲手拆掉了 AI 工厂？",
+      "url": "https://www.infoq.cn/article/mllu4wpvjpdb2yyxl84r",
       "desc": "",
       "tag": "AI/ML",
       "sources": [
-        "lobsters"
+        "infoq_cn"
       ],
-      "score": 47.0
+      "score": 45.5
     },
     {
       "rank": 13,
-      "title": "[GitHub] alesha-pro/llm.asm",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "title": "别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍",
+      "url": "https://www.infoq.cn/article/hfdhsmozwpqvziwhc77s",
+      "desc": "",
       "tag": "AI/ML",
       "sources": [
-        "github"
+        "infoq_cn"
       ],
-      "score": 45.6
-    },
-    {
-      "rank": 14,
-      "title": "[GitHub] ProjectLeonida/mandy",
-      "url": "https://github.com/projectleonida/mandy",
-      "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 45.4
-    },
-    {
-      "rank": 15,
-      "title": "[GitHub] fxceless/victory-fork",
-      "url": "https://github.com/fxceless/victory-fork",
-      "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 45.2
+      "score": 45.5
     }
   ]
 }
