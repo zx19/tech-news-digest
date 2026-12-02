@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-02",
+  "count": 14,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "desc": "ty, Astral&#x27;s Python type checker and language server, is now stable and ready for production use.",
+      "tag": "语言/框架",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
+      "title": "ATProto's private data protocol is now in beta",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "desc": "The biggest expansion of the AT Protocol since inception is now ready for a new generation of apps.",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 3,
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "desc": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
+      "desc": "I&#x27;m not sure why I have to be the one to say this. AI is fantastic, it&#x27;s capable of finding incredibly obscure, complex vulnerabilities, but making each one a media extraordinaire is showing",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "Advent of Code 2026",
+      "url": "https://adventofcode.com",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "[GitHub] QuixiAI/nvdriver",
+      "url": "https://github.com/quixiai/nvdriver",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 48.4
+    },
+    {
+      "rank": 7,
+      "title": "The Big List of Slop",
+      "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 8,
+      "title": "“…and the proof is checked in Lean”",
+      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 9,
+      "title": "age and post-quantum cryptography",
+      "url": "https://age-encryption.org/pq-warning",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "Tecolot - Native terminal for macOS",
+      "url": "https://tecolot.com",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "[GitHub] gary23w/f-ck_data_brokers",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 46.3
+    },
+    {
+      "rank": 12,
+      "title": "[GitHub] readmet3xt-lab/foxhound",
+      "url": "https://github.com/readmet3xt-lab/foxhound",
+      "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. ",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 43.7
+    },
+    {
+      "rank": 13,
+      "title": "[GitHub] sol1560/Captae",
+      "url": "https://github.com/sol1560/captae",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 40.1
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] Nwflower/Reims-Go",
+      "url": "https://github.com/nwflower/reims-go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 39.7
+    }
+  ]
+}
