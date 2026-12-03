@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-02",
-  "count": 14,
+  "date": "2026-12-03",
+  "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "url": "https://astral.sh/blog/ty-1.0",
-      "desc": "ty, Astral&#x27;s Python type checker and language server, is now stable and ready for production use.",
-      "tag": "语言/框架",
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/press-room/press-releases-statements/press-release-view/article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+      "desc": "",
+      "tag": "综合",
       "sources": [
         "hackernews",
         "lobsters"
@@ -16,10 +16,10 @@
     },
     {
       "rank": 2,
-      "title": "ATProto's private data protocol is now in beta",
-      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
-      "desc": "The biggest expansion of the AT Protocol since inception is now ready for a new generation of apps.",
-      "tag": "综合",
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-december/009817.html",
+      "desc": "",
+      "tag": "AI/ML",
       "sources": [
         "hackernews",
         "lobsters"
@@ -28,31 +28,32 @@
     },
     {
       "rank": 3,
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "url": "https://www.aboutamazon.com/amazon-ergo",
-      "desc": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
-      "tag": "AI/ML",
+      "title": "HTML esoterica – en-GB vs. en_GB",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1",
+      "desc": "A collection of bad practices in HTML, copied from real websites.",
+      "tag": "综合",
       "sources": [
-        "hackernews"
+        "hackernews",
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 53.0
     },
     {
       "rank": 4,
-      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please",
-      "desc": "I&#x27;m not sure why I have to be the one to say this. AI is fantastic, it&#x27;s capable of finding incredibly obscure, complex vulnerabilities, but making each one a media extraordinaire is showing",
+      "title": "[GitHub] QuixiAI/nvdriver",
+      "url": "https://github.com/quixiai/nvdriver",
+      "desc": "",
       "tag": "AI/ML",
       "sources": [
-        "hackernews"
+        "github"
       ],
       "score": 50.0
     },
     {
       "rank": 5,
-      "title": "Advent of Code 2026",
-      "url": "https://adventofcode.com",
-      "desc": "",
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory",
+      "desc": "Reading between the lines of today&#39;s NSA advisory, that implies 256-bit elliptic curves are likely broken or significantly weaker than we thought.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -61,17 +62,61 @@
     },
     {
       "rank": 6,
-      "title": "[GitHub] QuixiAI/nvdriver",
-      "url": "https://github.com/quixiai/nvdriver",
-      "desc": "",
-      "tag": "AI/ML",
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+      "desc": "We introduce ext, a safe, extensible, self-improving agent harness inspired by eBPF: agents write policies for their own execution, and a verifier proves each one satisfies the specified rules before ",
+      "tag": "综合",
       "sources": [
-        "github"
+        "hackernews"
       ],
-      "score": 48.4
+      "score": 50.0
     },
     {
       "rank": 7,
+      "title": "Take care redacting WebP images",
+      "url": "https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 8,
+      "title": "Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop",
+      "url": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 9,
+      "title": "Continuwuity v26.11.0",
+      "url": "https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "NixOS specialisations",
+      "url": "https://nobe4.fr/posts/nixos-specialisations",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
       "title": "The Big List of Slop",
       "url": "https://ohadravid.github.io/posts/2026-11-list-of-slop",
       "desc": "",
@@ -82,73 +127,18 @@
       "score": 47.0
     },
     {
-      "rank": 8,
-      "title": "“…and the proof is checked in Lean”",
-      "url": "https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 9,
-      "title": "age and post-quantum cryptography",
-      "url": "https://age-encryption.org/pq-warning",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 10,
-      "title": "Tecolot - Native terminal for macOS",
-      "url": "https://tecolot.com",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 11,
-      "title": "[GitHub] gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 46.3
-    },
-    {
       "rank": 12,
-      "title": "[GitHub] readmet3xt-lab/foxhound",
-      "url": "https://github.com/readmet3xt-lab/foxhound",
-      "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. ",
+      "title": "[GitHub] wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "tag": "综合",
       "sources": [
         "github"
       ],
-      "score": 43.7
+      "score": 42.3
     },
     {
       "rank": 13,
-      "title": "[GitHub] sol1560/Captae",
-      "url": "https://github.com/sol1560/captae",
-      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 40.1
-    },
-    {
-      "rank": 14,
       "title": "[GitHub] Nwflower/Reims-Go",
       "url": "https://github.com/nwflower/reims-go",
       "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
@@ -156,7 +146,29 @@
       "sources": [
         "github"
       ],
-      "score": 39.7
+      "score": 40.7
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/victory-xmem",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 39.9
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/wsm",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 39.4
     }
   ]
 }
