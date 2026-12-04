@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-04",
+  "count": 12,
+  "items": [
+    {
+      "rank": 1,
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-how-i-almost-found-the-emudhra-d4-private-key.html",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model",
+      "desc": "If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 3,
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 4,
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "url": "https://tarides.com/blog/2026-11-26-wax",
+      "desc": "Wax is a Rust-like syntax for WebAssembly, with an OCaml toolchain that converts between Wax, WAT and binary Wasm in every direction.",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 53.0
+    },
+    {
+      "rank": 5,
+      "title": "[GitHub] wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "Got PQC?",
+      "url": "https://www.gotpqc.com",
+      "desc": "Check whether a TLS endpoint negotiates post-quantum key exchange.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "1.1.1.1 is a palindrome",
+      "url": "https://cachebag.sh/journal/palindrome",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 8,
+      "title": "An interactive reading of the leaked Windows XP source code",
+      "url": "https://lr0.org/blog/p/winxp",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 9,
+      "title": "[GitHub] mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/wsm",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 44.0
+    },
+    {
+      "rank": 10,
+      "title": "[GitHub] Nwflower/Reims-Go",
+      "url": "https://github.com/nwflower/reims-go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 41.8
+    },
+    {
+      "rank": 11,
+      "title": "[GitHub] lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/victory-xmem",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 41.1
+    },
+    {
+      "rank": 12,
+      "title": "[GitHub] luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/lyra",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 38.7
+    }
+  ]
+}
