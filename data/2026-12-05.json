@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-05",
+  "count": 15,
+  "items": [
+    {
+      "rank": 1,
+      "title": "[GitHub] wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 2,
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "desc": "markus@ OpenBSD-Commit-ID: c5bfb4c2067444ca95dd72cc4fd8ddd6e12a15c4",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 3,
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/google_play_integrity_locks_out_alternative_operating_systems",
+      "desc": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k",
+      "desc": "How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com",
+      "desc": "Free, open-source SPICE circuit simulator for Windows, Mac, Linux and your browser. Runs while you draw. 4,647 of 4,647 signals match ngspice.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "Post-Quantum GitHub SSH",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 8,
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 9,
+      "title": "Software purpose built for Nix",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "Snapshot tests in Gleam: smarter testing, less work",
+      "url": "https://youtu.be/0eosfpn0ywo",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "[GitHub] mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/wsm",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 45.8
+    },
+    {
+      "rank": 13,
+      "title": "[GitHub] luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/lyra",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 39.8
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 38.8
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] Wangdev0/ebti",
+      "url": "https://github.com/wangdev0/ebti",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 38.5
+    }
+  ]
+}

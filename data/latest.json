@@ -1,57 +1,9 @@
 {
-  "date": "2026-12-04",
-  "count": 12,
+  "date": "2026-12-05",
+  "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "url": "https://blog.hboeck.de/archives/910-how-i-almost-found-the-emudhra-d4-private-key.html",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "hackernews",
-        "lobsters"
-      ],
-      "score": 56.0
-    },
-    {
-      "rank": 2,
-      "title": "An OS with no threads: The Actor Model",
-      "url": "https://www.timdbg.com/posts/dbgos-actor-model",
-      "desc": "If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design",
-      "tag": "AI/ML",
-      "sources": [
-        "hackernews",
-        "lobsters"
-      ],
-      "score": 56.0
-    },
-    {
-      "rank": 3,
-      "title": "Rex is now available to everyone",
-      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-      "desc": "",
-      "tag": "AI/ML",
-      "sources": [
-        "hackernews",
-        "lobsters"
-      ],
-      "score": 56.0
-    },
-    {
-      "rank": 4,
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "url": "https://tarides.com/blog/2026-11-26-wax",
-      "desc": "Wax is a Rust-like syntax for WebAssembly, with an OCaml toolchain that converts between Wax, WAT and binary Wasm in every direction.",
-      "tag": "综合",
-      "sources": [
-        "hackernews",
-        "lobsters"
-      ],
-      "score": 53.0
-    },
-    {
-      "rank": 5,
       "title": "[GitHub] wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
@@ -62,10 +14,54 @@
       "score": 50.0
     },
     {
+      "rank": 2,
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "desc": "markus@ OpenBSD-Commit-ID: c5bfb4c2067444ca95dd72cc4fd8ddd6e12a15c4",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 3,
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/google_play_integrity_locks_out_alternative_operating_systems",
+      "desc": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k",
+      "desc": "How AI startups buy viral launches on X through agencies like Doomers AI, with screenshots of the launches, Hacker News threads, and published pricing.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
       "rank": 6,
-      "title": "Got PQC?",
-      "url": "https://www.gotpqc.com",
-      "desc": "Check whether a TLS endpoint negotiates post-quantum key exchange.",
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com",
+      "desc": "Free, open-source SPICE circuit simulator for Windows, Mac, Linux and your browser. Runs while you draw. 4,647 of 4,647 signals match ngspice.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -74,8 +70,8 @@
     },
     {
       "rank": 7,
-      "title": "1.1.1.1 is a palindrome",
-      "url": "https://cachebag.sh/journal/palindrome",
+      "title": "Post-Quantum GitHub SSH",
+      "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -85,8 +81,19 @@
     },
     {
       "rank": 8,
-      "title": "An interactive reading of the leaked Windows XP source code",
-      "url": "https://lr0.org/blog/p/winxp",
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 9,
+      "title": "Software purpose built for Nix",
+      "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -95,7 +102,29 @@
       "score": 47.0
     },
     {
-      "rank": 9,
+      "rank": 10,
+      "title": "Snapshot tests in Gleam: smarter testing, less work",
+      "url": "https://youtu.be/0eosfpn0ywo",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
       "title": "[GitHub] mxhm11cr/WSM",
       "url": "https://github.com/mxhm11cr/wsm",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
@@ -103,32 +132,10 @@
       "sources": [
         "github"
       ],
-      "score": 44.0
+      "score": 45.8
     },
     {
-      "rank": 10,
-      "title": "[GitHub] Nwflower/Reims-Go",
-      "url": "https://github.com/nwflower/reims-go",
-      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 41.8
-    },
-    {
-      "rank": 11,
-      "title": "[GitHub] lobomfz/VIctory-xmem",
-      "url": "https://github.com/lobomfz/victory-xmem",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 41.1
-    },
-    {
-      "rank": 12,
+      "rank": 13,
       "title": "[GitHub] luka0x12/Lyra",
       "url": "https://github.com/luka0x12/lyra",
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
@@ -136,7 +143,29 @@
       "sources": [
         "github"
       ],
-      "score": 38.7
+      "score": 39.8
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 38.8
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] Wangdev0/ebti",
+      "url": "https://github.com/wangdev0/ebti",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 38.5
     }
   ]
 }
