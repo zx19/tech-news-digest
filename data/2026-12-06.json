@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-06",
+  "count": 15,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2",
+      "desc": "The first version of Minisign was released in 2015, almost 12 years ago.",
+      "tag": "综合",
+      "sources": [
+        "lobsters",
+        "hackernews"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
+      "title": "[GitHub] wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 3,
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "url": "https://hy.tencent.ai/research/hymath",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "desc": "signatures based on draft-ietf-sshm-composite-sigs-01 as &amp;quot;ssh-mldsa87-p384&amp;quot; with the corresponding &amp;quot;ssh-mldsa87-p384-cert&amp;quot; certificate type Not yet enabled by defau",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "desc": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 8,
+      "title": "[GitHub] gamingwithhomie/larp",
+      "url": "https://github.com/gamingwithhomie/larp",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 48.9
+    },
+    {
+      "rank": 9,
+      "title": "[GitHub] mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/wsm",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 47.7
+    },
+    {
+      "rank": 10,
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "How we sped up Forester by 10x",
+      "url": "https://www.forester-notes.org/k9ux",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "Embedded Rust from Scratch",
+      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "desc": "",
+      "tag": "语言/框架",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 13,
+      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] openai/mcpfs",
+      "url": "https://github.com/openai/mcpfs",
+      "desc": "MCP Filesystem Tools",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 42.1
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/lyra",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 40.1
+    }
+  ]
+}
