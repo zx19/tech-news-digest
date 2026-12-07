@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-07",
+  "count": 12,
+  "items": [
+    {
+      "rank": 1,
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary",
+      "desc": "It secured much of the internet, including the parts that distrusted it.",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 3,
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "desc": "Text a friend, write a thank-you note, compliment a stranger — people appreciate these gestures.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "Economics be damned",
+      "url": "https://blog.happyfellow.dev/economics-be-damned",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 7,
+      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 8,
+      "title": "The Tech Stack for My First Book",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 9,
+      "title": "Document Everything",
+      "url": "https://gracefulliberty.com/articles/document-everything",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "url": "https://www.infoq.cn/article/4zljkqcu4hyoyeekpnze",
+      "desc": "",
+      "tag": "云原生",
+      "sources": [
+        "infoq_cn"
+      ],
+      "score": 45.5
+    },
+    {
+      "rank": 12,
+      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+      "url": "https://www.infoq.cn/article/sehzbqqtrffr9wiw5oiu",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "infoq_cn"
+      ],
+      "score": 45.5
+    }
+  ]
+}

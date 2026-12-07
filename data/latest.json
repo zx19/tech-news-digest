@@ -1,36 +1,37 @@
 {
-  "date": "2026-12-06",
-  "count": 15,
+  "date": "2026-12-07",
+  "count": 12,
   "items": [
     {
       "rank": 1,
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2",
-      "desc": "The first version of Minisign was released in 2015, almost 12 years ago.",
+      "title": "GitHub needs collective moderation primitives",
+      "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "lobsters",
-        "hackernews"
+        "hackernews",
+        "lobsters"
       ],
       "score": 56.0
     },
     {
       "rank": 2,
-      "title": "[GitHub] wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
-      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+      "url": "https://www.int08h.com/post/p-256-obituary",
+      "desc": "It secured much of the internet, including the parts that distrusted it.",
       "tag": "综合",
       "sources": [
-        "github"
+        "hackernews",
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 56.0
     },
     {
       "rank": 3,
-      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "url": "https://hy.tencent.ai/research/hymath",
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item",
       "desc": "",
-      "tag": "AI/ML",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -38,8 +39,8 @@
     },
     {
       "rank": 4,
-      "title": "How Hot Are Mitochondria?",
-      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "title": "They are vibecoding in the field",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -49,10 +50,10 @@
     },
     {
       "rank": 5,
-      "title": "Local models are good enough now",
-      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
-      "desc": "",
-      "tag": "AI/ML",
+      "title": "Small acts of kindness matter more than you think (2023)",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "desc": "Text a friend, write a thank-you note, compliment a stranger — people appreciate these gestures.",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -60,54 +61,54 @@
     },
     {
       "rank": 6,
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "desc": "signatures based on draft-ietf-sshm-composite-sigs-01 as &amp;quot;ssh-mldsa87-p384&amp;quot; with the corresponding &amp;quot;ssh-mldsa87-p384-cert&amp;quot; certificate type Not yet enabled by defau",
+      "title": "Economics be damned",
+      "url": "https://blog.happyfellow.dev/economics-be-damned",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 7,
-      "title": "LLM UI Smells and How to Avoid Them",
-      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "desc": "LLM UI Smells. GitHub Gist: instantly share code, notes, and snippets.",
+      "title": "Sans AI reads fine to AI. It doesn't read at all to me",
+      "url": "https://xogium.me/sans-ai-reads-fine-to-ai",
+      "desc": "",
       "tag": "AI/ML",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 8,
-      "title": "[GitHub] gamingwithhomie/larp",
-      "url": "https://github.com/gamingwithhomie/larp",
-      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "title": "The Tech Stack for My First Book",
+      "url": "https://refactoringenglish.com/blog/tech-stack-first-book",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "github"
+        "lobsters"
       ],
-      "score": 48.9
+      "score": 47.0
     },
     {
       "rank": 9,
-      "title": "[GitHub] mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/wsm",
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "title": "Document Everything",
+      "url": "https://gracefulliberty.com/articles/document-everything",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "github"
+        "lobsters"
       ],
-      "score": 47.7
+      "score": 47.0
     },
     {
       "rank": 10,
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys",
       "desc": "",
-      "tag": "AI/ML",
+      "tag": "综合",
       "sources": [
         "lobsters"
       ],
@@ -115,58 +116,25 @@
     },
     {
       "rank": 11,
-      "title": "How we sped up Forester by 10x",
-      "url": "https://www.forester-notes.org/k9ux",
+      "title": "瞄准智能体算力底座：Arm AGI CPU 与 OpenCloudOS 9 完成兼容认证",
+      "url": "https://www.infoq.cn/article/4zljkqcu4hyoyeekpnze",
       "desc": "",
-      "tag": "综合",
+      "tag": "云原生",
       "sources": [
-        "lobsters"
+        "infoq_cn"
       ],
-      "score": 47.0
+      "score": 45.5
     },
     {
       "rank": 12,
-      "title": "Embedded Rust from Scratch",
-      "url": "https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html",
+      "title": "传统密码算法受 AI 冲击，蚂蚁数科开源高安全零知识证明虚拟机",
+      "url": "https://www.infoq.cn/article/sehzbqqtrffr9wiw5oiu",
       "desc": "",
-      "tag": "语言/框架",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 13,
-      "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
-      "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 14,
-      "title": "[GitHub] openai/mcpfs",
-      "url": "https://github.com/openai/mcpfs",
-      "desc": "MCP Filesystem Tools",
       "tag": "AI/ML",
       "sources": [
-        "github"
+        "infoq_cn"
       ],
-      "score": 42.1
-    },
-    {
-      "rank": 15,
-      "title": "[GitHub] luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/lyra",
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 40.1
+      "score": 45.5
     }
   ]
 }
