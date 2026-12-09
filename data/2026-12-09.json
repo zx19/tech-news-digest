@@ -1,0 +1,161 @@
+{
+  "date": "2026-12-09",
+  "count": 14,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "desc": "A delightful language with friendly error messages, great performance, small assets, and no runtime exceptions.",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
+      "title": "[GitHub] larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 3,
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks",
+      "desc": "AI is exposing cracks in the encryption that protects the internet. The replacements should be the strongest, openly vetted options available, not simply whatever NSA approves.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+      "desc": "The results led the district to place purifiers at every preschool, special education classroom, nurse’s office and main office.",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "desc": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 9, 2026 December 9, 2026 (16:13 UTC) HashiCorp has identified unauthorized access within the HCP Terraform environm",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta",
+      "desc": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "[GitHub] HKUDS/Game-Anything",
+      "url": "https://github.com/hkuds/game-anything",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 48.9
+    },
+    {
+      "rank": 8,
+      "title": "What is your personal infosec setup?",
+      "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+      "desc": "With all the recent breaches and lots more to come, what are you all doing for your personal security?",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 9,
+      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "url": "https://neovim.io/news/release-0.13",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "Making rustc faster with TPDE",
+      "url": "https://technop.org/blog/tpde",
+      "desc": "",
+      "tag": "语言/框架",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "[GitHub] RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/ritonchain/awesome-claude-trading",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 45.6
+    },
+    {
+      "rank": 13,
+      "title": "[GitHub] MiniMax-AI/MFlashKV",
+      "url": "https://github.com/minimax-ai/mflashkv",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 42.9
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] Covex-Code/covex-neuron",
+      "url": "https://github.com/covex-code/covex-neuron",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 42.2
+    }
+  ]
+}

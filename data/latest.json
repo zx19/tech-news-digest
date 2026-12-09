@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-08",
-  "count": 15,
+  "date": "2026-12-09",
+  "count": 14,
   "items": [
     {
       "rank": 1,
-      "title": "[GitHub] wrong-nebula/sculta",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "desc": "A delightful language with friendly error messages, great performance, small assets, and no runtime exceptions.",
       "tag": "综合",
       "sources": [
-        "github"
+        "hackernews",
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 56.0
     },
     {
       "rank": 2,
@@ -26,21 +27,21 @@
     },
     {
       "rank": 3,
-      "title": "[GitHub] mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/wsm",
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks",
+      "desc": "AI is exposing cracks in the encryption that protects the internet. The replacements should be the strongest, openly vetted options available, not simply whatever NSA approves.",
       "tag": "综合",
       "sources": [
-        "github"
+        "hackernews"
       ],
       "score": 50.0
     },
     {
       "rank": 4,
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-      "desc": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
-      "tag": "综合",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+      "desc": "The results led the district to place purifiers at every preschool, special education classroom, nurse’s office and main office.",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -48,10 +49,10 @@
     },
     {
       "rank": 5,
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-      "desc": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 On December 5, 2026, HashiCorp identified potentially malicious activity involving our continuous integration (CI) systems. We initiated a",
-      "tag": "安全",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "desc": "Bulletin ID: HCSEC-2026-64 Publication Date: December 7, 2026 Updated Date: December 9, 2026 December 9, 2026 (16:13 UTC) HashiCorp has identified unauthorized access within the HCP Terraform environm",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -59,9 +60,9 @@
     },
     {
       "rank": 6,
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "url": "https://www.lesswrong.com/posts/g4frpj6s9joahskwk/donald-knuth-near-the-end",
-      "desc": "Donald Knuth, the gnomic craftsman of the Art of Programming, gave his annual Christmas Lecture today, titled “Claude and The Art of Computer Program…",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta",
+      "desc": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
       "tag": "AI/ML",
       "sources": [
         "hackernews"
@@ -70,30 +71,30 @@
     },
     {
       "rank": 7,
-      "title": "State of AI 2026 by OpenRouter",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "desc": "A study of 3.1 quadrillion tokens",
-      "tag": "AI/ML",
+      "title": "[GitHub] HKUDS/Game-Anything",
+      "url": "https://github.com/hkuds/game-anything",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "tag": "综合",
       "sources": [
-        "hackernews"
+        "github"
       ],
-      "score": 50.0
+      "score": 48.9
     },
     {
       "rank": 8,
-      "title": "Updates to R2 Pricing in 2027",
-      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update",
-      "desc": "R2 Standard storage pricing is changing from $0.015 per GB-month to $0.0185 per GB-month in 2027, and new high-bandwidth options are available for faster throughput.",
+      "title": "What is your personal infosec setup?",
+      "url": "https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup",
+      "desc": "With all the recent breaches and lots more to come, what are you all doing for your personal security?",
       "tag": "综合",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 9,
-      "title": "Formatting code blocks in HTML",
-      "url": "https://ratfactor.com/cards/html-code-blocks",
+      "title": "Neovim 0.13: Multicursor, Remote-SSH, vim.async",
+      "url": "https://neovim.io/news/release-0.13",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -103,9 +104,9 @@
     },
     {
       "rank": 10,
-      "title": "Gödel’s letter to von Neumann (1956)",
-      "url": "https://www.cs.cmu.edu/~cdm/resources/goedelvonneumann.pdf",
-      "desc": "“Namely, it would obviously mean that in spite of the undecidability of the Entscheidungsproblem, the mental work of a mathematician concerning Yes-or-No questions could be completely replaced by a ma",
+      "title": "Installing NetBSD 11.1 on a HP Jornada 680 in 2026",
+      "url": "https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "lobsters"
@@ -114,8 +115,8 @@
     },
     {
       "rank": 11,
-      "title": "Zig, C, Rust and Go: Which One for Which Job",
-      "url": "https://www.mtsoukalos.eu/2026/12/zig-c-rust-and-go-which-one-for-which-job",
+      "title": "Making rustc faster with TPDE",
+      "url": "https://technop.org/blog/tpde",
       "desc": "",
       "tag": "语言/框架",
       "sources": [
@@ -125,39 +126,17 @@
     },
     {
       "rank": 12,
-      "title": "The Tech Stack for My First Book",
-      "url": "https://refactoringenglish.com/blog/tech-stack-first-book",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 13,
-      "title": "Document Everything",
-      "url": "https://gracefulliberty.com/articles/document-everything",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 14,
-      "title": "[GitHub] HKUDS/Game-Anything",
-      "url": "https://github.com/hkuds/game-anything",
-      "desc": "Game-Anything: Play Games. Learn Anything",
-      "tag": "综合",
+      "title": "[GitHub] RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/ritonchain/awesome-claude-trading",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "tag": "AI/ML",
       "sources": [
         "github"
       ],
-      "score": 45.5
+      "score": 45.6
     },
     {
-      "rank": 15,
+      "rank": 13,
       "title": "[GitHub] MiniMax-AI/MFlashKV",
       "url": "https://github.com/minimax-ai/mflashkv",
       "desc": "",
@@ -165,7 +144,18 @@
       "sources": [
         "github"
       ],
-      "score": 41.9
+      "score": 42.9
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] Covex-Code/covex-neuron",
+      "url": "https://github.com/covex-code/covex-neuron",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 42.2
     }
   ]
 }
