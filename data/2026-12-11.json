@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-11",
+  "count": 13,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+      "desc": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on ",
+      "tag": "云原生",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
+      "title": "[GitHub] larpcity/larp",
+      "url": "https://github.com/larpcity/larp",
+      "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 3,
+      "title": "[GitHub] HKUDS/Game-Anything",
+      "url": "https://github.com/hkuds/game-anything",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+      "desc": "Since 19.2, every GitLab issue hides instructions for AI agents, ordering them to follow repository files and to use GitLabâs own CLI. There is no opt-out.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please",
+      "desc": "SonyVAIOPCG-U1-2 I have an iPad. I do not want to put a floppy keyboard on it. That keyboard is mushy and hard to use. Tablets took up the space these had...",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+      "desc": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "desc": "Focused human attention is the most powerful force in the world, and it is at an all-time low. On telescreens, soma, scholē, and what an economy built around attention would look like.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 8,
+      "title": "[GitHub] tiann/iDroid",
+      "url": "https://github.com/tiann/idroid",
+      "desc": "Open an app. You're in iOS.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 49.8
+    },
+    {
+      "rank": 9,
+      "title": "[GitHub] RitOnchain/awesome-claude-trading",
+      "url": "https://github.com/ritonchain/awesome-claude-trading",
+      "desc": "Curated list of awesome Claude trading resources.",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 47.6
+    },
+    {
+      "rank": 10,
+      "title": "libexpat and Sorona.xyz are not on the same team",
+      "url": "https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "The x86-64 levels do not match the hardware",
+      "url": "https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "nix quiz",
+      "url": "https://figsoda.github.io/nix-quiz",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 13,
+      "title": "[GitHub] 51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 44.1
+    }
+  ]
+}
