@@ -1,9 +1,21 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "count": 15,
   "items": [
     {
       "rank": 1,
+      "title": "Rust Needs to Decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize",
+      "desc": "we can&#x27;t stop the world from changing, but we can influence how it changes",
+      "tag": "语言/框架",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
       "title": "[GitHub] tiann/iDroid",
       "url": "https://github.com/tiann/idroid",
       "desc": "Open an app. You're in iOS.",
@@ -14,29 +26,7 @@
       "score": 50.0
     },
     {
-      "rank": 2,
-      "title": "[GitHub] HKUDS/Game-Anything",
-      "url": "https://github.com/hkuds/game-anything",
-      "desc": "Game-Anything: Play Games. Learn Anything",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 50.0
-    },
-    {
       "rank": 3,
-      "title": "[GitHub] skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 4,
       "title": "[GitHub] 51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
@@ -47,42 +37,9 @@
       "score": 50.0
     },
     {
-      "rank": 5,
-      "title": "I found re-used images in Alzheimer's papers",
-      "url": "https://science.caseyhandmer.com/alzheimers",
-      "desc": "While I&#x27;m working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer&#x27;s research. Already w",
-      "tag": "综合",
-      "sources": [
-        "hackernews"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 6,
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/the-abc-conjecture-december-11-2026/paper.pdf",
-      "desc": "Contribute to openai/math development by creating an account on GitHub.",
-      "tag": "综合",
-      "sources": [
-        "hackernews"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 7,
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/mcfredward/tabletop-beamer",
-      "desc": "Atmospheric projection mapping for tabletop board games. - McFredward/TableTop-Beamer",
-      "tag": "综合",
-      "sources": [
-        "hackernews"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 8,
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "rank": 4,
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "url": "https://gravitylinux.org/blog/m4-release",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -91,10 +48,10 @@
       "score": 50.0
     },
     {
-      "rank": 9,
-      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "desc": "Curry developed the BBC Micro computers, which introduced a generation of British schoolchildren to IT.",
+      "rank": 5,
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "url": "https://news.ycombinator.com/item",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -102,7 +59,29 @@
       "score": 50.0
     },
     {
-      "rank": 10,
+      "rank": 6,
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "desc": "Radar detectors only hear the radar gun. SØPHIA listens for everything else a modern cop car is broadcasting.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "Google Fi adds Verizon as a second 5G network",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network",
+      "desc": "Google Fi Wireless is launching a new super network, combining two 5G networks with millions of Wi-Fi networks in one phone plan.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 8,
       "title": "[GitHub] RitOnchain/awesome-claude-trading",
       "url": "https://github.com/ritonchain/awesome-claude-trading",
       "desc": "Curated list of awesome Claude trading resources.",
@@ -110,12 +89,34 @@
       "sources": [
         "github"
       ],
-      "score": 48.3
+      "score": 48.5
+    },
+    {
+      "rank": 9,
+      "title": "And now we are Rust",
+      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "desc": "",
+      "tag": "语言/框架",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
     },
     {
       "rank": 11,
-      "title": "jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative",
+      "title": "Multiple Return Values, Without Boxing",
+      "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -125,8 +126,8 @@
     },
     {
       "rank": 12,
-      "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
-      "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond",
+      "title": "JXL Art Gallery – JPEG XL",
+      "url": "https://jpegxl.info/art",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -136,8 +137,8 @@
     },
     {
       "rank": 13,
-      "title": "Miser: an economical Common Lisp",
-      "url": "https://www.stylewarning.com/posts/miser",
+      "title": "We can do better than realloc",
+      "url": "https://belkadan.com/blog/2026/12/realloc",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -147,25 +148,25 @@
     },
     {
       "rank": 14,
-      "title": "Hundreds of papers report randomly generated numbers as data",
-      "url": "https://blacklight.science/posts/papers-report-rng-data",
-      "desc": "",
+      "title": "[GitHub] 51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "tag": "综合",
       "sources": [
-        "lobsters"
+        "github"
       ],
-      "score": 47.0
+      "score": 46.3
     },
     {
       "rank": 15,
-      "title": "We can do better than realloc",
-      "url": "https://belkadan.com/blog/2026/12/realloc",
-      "desc": "",
+      "title": "[GitHub] anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "tag": "综合",
       "sources": [
-        "lobsters"
+        "github"
       ],
-      "score": 47.0
+      "score": 44.4
     }
   ]
 }
