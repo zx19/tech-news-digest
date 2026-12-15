@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-13",
-  "count": 15,
+  "date": "2026-12-15",
+  "count": 13,
   "items": [
     {
       "rank": 1,
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize",
-      "desc": "we can&#x27;t stop the world from changing, but we can influence how it changes",
-      "tag": "语言/框架",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "desc": "",
+      "tag": "综合",
       "sources": [
         "hackernews",
         "lobsters"
@@ -16,6 +16,18 @@
     },
     {
       "rank": 2,
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home",
+      "desc": "The computer is here for you to use. (Well, mostly you. Probably.)",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 3,
       "title": "[GitHub] tiann/iDroid",
       "url": "https://github.com/tiann/idroid",
       "desc": "Open an app. You're in iOS.",
@@ -26,7 +38,7 @@
       "score": 50.0
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "[GitHub] 51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
@@ -37,22 +49,11 @@
       "score": 50.0
     },
     {
-      "rank": 4,
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "hackernews"
-      ],
-      "score": 50.0
-    },
-    {
       "rank": 5,
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item",
-      "desc": "",
-      "tag": "综合",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/dec/13/astra-is-a-beast",
+      "desc": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -60,9 +61,9 @@
     },
     {
       "rank": 6,
-      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
-      "desc": "Radar detectors only hear the radar gun. SØPHIA listens for everything else a modern cop car is broadcasting.",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -71,10 +72,10 @@
     },
     {
       "rank": 7,
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network",
-      "desc": "Google Fi Wireless is launching a new super network, combining two 5G networks with millions of Wi-Fi networks in one phone plan.",
-      "tag": "综合",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "desc": "",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -82,19 +83,30 @@
     },
     {
       "rank": 8,
-      "title": "[GitHub] RitOnchain/awesome-claude-trading",
-      "url": "https://github.com/ritonchain/awesome-claude-trading",
-      "desc": "Curated list of awesome Claude trading resources.",
-      "tag": "AI/ML",
+      "title": "Let's Code Like It's 1995",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/11",
+      "desc": "",
+      "tag": "综合",
       "sources": [
-        "github"
+        "lobsters"
       ],
-      "score": 48.5
+      "score": 47.0
     },
     {
       "rank": 9,
-      "title": "And now we are Rust",
-      "url": "https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089",
+      "title": "Haiku Activity & Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
       "desc": "",
       "tag": "语言/框架",
       "sources": [
@@ -103,51 +115,7 @@
       "score": 47.0
     },
     {
-      "rank": 10,
-      "title": "Stop the STOP CSAM Act",
-      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
       "rank": 11,
-      "title": "Multiple Return Values, Without Boxing",
-      "url": "https://jnkr.tech/blog/unboxed-multiple-returns",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 12,
-      "title": "JXL Art Gallery – JPEG XL",
-      "url": "https://jpegxl.info/art",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 13,
-      "title": "We can do better than realloc",
-      "url": "https://belkadan.com/blog/2026/12/realloc",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 14,
       "title": "[GitHub] 51bodila/quant-trading-math",
       "url": "https://github.com/51bodila/quant-trading-math",
       "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
@@ -155,18 +123,29 @@
       "sources": [
         "github"
       ],
-      "score": 46.3
+      "score": 46.7
     },
     {
-      "rank": 15,
-      "title": "[GitHub] anshpay/simbox",
-      "url": "https://github.com/anshpay/simbox",
-      "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "rank": 12,
+      "title": "[GitHub] Misakago/langcore-live2d-studio",
+      "url": "https://github.com/misakago/langcore-live2d-studio",
+      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
       "tag": "综合",
       "sources": [
         "github"
       ],
-      "score": 44.4
+      "score": 45.0
+    },
+    {
+      "rank": 13,
+      "title": "[GitHub] RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/ritonchain/awesome-free-ai-apis",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 43.6
     }
   ]
 }
