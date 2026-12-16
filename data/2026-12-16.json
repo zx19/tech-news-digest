@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-16",
+  "count": 15,
+  "items": [
+    {
+      "rank": 1,
+      "title": "[GitHub] lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "desc": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
+      "tag": "综合",
+      "sources": [
+        "github",
+        "hackernews"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch",
+      "desc": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "tag": "综合",
+      "sources": [
+        "lobsters",
+        "hackernews"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 3,
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "desc": "Expectations of and policy for LLM-generated contributions to Go.",
+      "tag": "语言/框架",
+      "sources": [
+        "lobsters",
+        "hackernews"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 4,
+      "title": "[GitHub] walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "[GitHub] 51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0",
+      "desc": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "desc": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
+      "tag": "安全",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 8,
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "desc": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 9,
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 10,
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 11,
+      "title": "MNT Research: AI Policy",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+      "url": "https://luke8086.dev/neonterm",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 13,
+      "title": "The Apparent End Of The Road For Oracle VirtualBox",
+      "url": "https://www.phoronix.com/news/oracle-virtualbox-apparent-end",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/ritonchain/awesome-free-ai-apis",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 44.0
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ace-music/ace-music-v1-flash",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 43.2
+    }
+  ]
+}

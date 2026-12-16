@@ -1,36 +1,48 @@
 {
-  "date": "2026-12-15",
-  "count": 13,
+  "date": "2026-12-16",
+  "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "Technical Review at Oxide",
-      "url": "https://rfd.shared.oxide.computer/rfd/0801",
-      "desc": "",
+      "title": "[GitHub] lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "desc": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
       "tag": "综合",
       "sources": [
-        "hackernews",
-        "lobsters"
+        "github",
+        "hackernews"
       ],
       "score": 56.0
     },
     {
       "rank": 2,
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home",
-      "desc": "The computer is here for you to use. (Well, mostly you. Probably.)",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch",
+      "desc": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
       "tag": "综合",
       "sources": [
-        "hackernews",
-        "lobsters"
+        "lobsters",
+        "hackernews"
       ],
       "score": 56.0
     },
     {
       "rank": 3,
-      "title": "[GitHub] tiann/iDroid",
-      "url": "https://github.com/tiann/idroid",
-      "desc": "Open an app. You're in iOS.",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "desc": "Expectations of and policy for LLM-generated contributions to Go.",
+      "tag": "语言/框架",
+      "sources": [
+        "lobsters",
+        "hackernews"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 4,
+      "title": "[GitHub] walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "tag": "综合",
       "sources": [
         "github"
@@ -38,7 +50,7 @@
       "score": 50.0
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "[GitHub] 51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
@@ -49,21 +61,10 @@
       "score": 50.0
     },
     {
-      "rank": 5,
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/dec/13/astra-is-a-beast",
-      "desc": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
-      "tag": "AI/ML",
-      "sources": [
-        "hackernews"
-      ],
-      "score": 50.0
-    },
-    {
       "rank": 6,
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0",
+      "desc": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -72,10 +73,10 @@
     },
     {
       "rank": 7,
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "desc": "",
-      "tag": "AI/ML",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "desc": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
+      "tag": "安全",
       "sources": [
         "hackernews"
       ],
@@ -83,19 +84,41 @@
     },
     {
       "rank": 8,
-      "title": "Let's Code Like It's 1995",
-      "url": "https://www.htmhell.dev/adventcalendar/2026/11",
-      "desc": "",
-      "tag": "综合",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "desc": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "tag": "AI/ML",
       "sources": [
-        "lobsters"
+        "hackernews"
       ],
-      "score": 47.0
+      "score": 50.0
     },
     {
       "rank": 9,
-      "title": "Haiku Activity & Contract Report, November 2026",
-      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 10,
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 11,
+      "title": "MNT Research: AI Policy",
+      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
       "desc": "",
       "tag": "AI/ML",
       "sources": [
@@ -104,40 +127,29 @@
       "score": 47.0
     },
     {
-      "rank": 10,
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
+      "rank": 12,
+      "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+      "url": "https://luke8086.dev/neonterm",
       "desc": "",
-      "tag": "语言/框架",
+      "tag": "综合",
       "sources": [
         "lobsters"
       ],
       "score": 47.0
     },
     {
-      "rank": 11,
-      "title": "[GitHub] 51bodila/quant-trading-math",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 46.7
-    },
-    {
-      "rank": 12,
-      "title": "[GitHub] Misakago/langcore-live2d-studio",
-      "url": "https://github.com/misakago/langcore-live2d-studio",
-      "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 45.0
-    },
-    {
       "rank": 13,
+      "title": "The Apparent End Of The Road For Oracle VirtualBox",
+      "url": "https://www.phoronix.com/news/oracle-virtualbox-apparent-end",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 14,
       "title": "[GitHub] RitOnchain/awesome-free-ai-apis",
       "url": "https://github.com/ritonchain/awesome-free-ai-apis",
       "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
@@ -145,7 +157,18 @@
       "sources": [
         "github"
       ],
-      "score": 43.6
+      "score": 44.0
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ace-music/ace-music-v1-flash",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 43.2
     }
   ]
 }
