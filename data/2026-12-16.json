@@ -4,9 +4,9 @@
   "items": [
     {
       "rank": 1,
-      "title": "[GitHub] lostfnm/hotd0g",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "desc": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
+      "title": "[GitHub] saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...",
       "tag": "综合",
       "sources": [
         "github",
@@ -16,9 +16,9 @@
     },
     {
       "rank": 2,
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch",
-      "desc": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "desc": "The loader, or dynamic linker, builds a process&#39;s memory image before the program runs. Its work includes mapping shared libraries into memory, resolving symbols and applying relocations. On Unix-",
       "tag": "综合",
       "sources": [
         "lobsters",
@@ -28,18 +28,6 @@
     },
     {
       "rank": 3,
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "desc": "Expectations of and policy for LLM-generated contributions to Go.",
-      "tag": "语言/框架",
-      "sources": [
-        "lobsters",
-        "hackernews"
-      ],
-      "score": 56.0
-    },
-    {
-      "rank": 4,
       "title": "[GitHub] walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
@@ -50,7 +38,7 @@
       "score": 50.0
     },
     {
-      "rank": 5,
+      "rank": 4,
       "title": "[GitHub] 51bodila/all-uncensored-ai",
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
@@ -61,10 +49,21 @@
       "score": 50.0
     },
     {
+      "rank": 5,
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "desc": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
       "rank": 6,
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0",
-      "desc": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
+      "desc": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -73,10 +72,10 @@
     },
     {
       "rank": 7,
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "desc": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
-      "tag": "安全",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "desc": "",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -84,9 +83,9 @@
     },
     {
       "rank": 8,
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-      "desc": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "desc": "",
       "tag": "AI/ML",
       "sources": [
         "hackernews"
@@ -95,9 +94,9 @@
     },
     {
       "rank": 9,
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models",
-      "desc": "",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
+      "desc": "Introducing UniFi Remote. Secure screen sharing, remote desktop access, and 4K hardware KVM in one seamless, license-free platform.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -106,17 +105,28 @@
     },
     {
       "rank": 10,
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item",
+      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
+      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive",
       "desc": "",
       "tag": "综合",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 11,
+      "title": "Some final thoughts for the students in my grad PL class",
+      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
       "title": "MNT Research: AI Policy",
       "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
       "desc": "",
@@ -127,22 +137,11 @@
       "score": 47.0
     },
     {
-      "rank": 12,
-      "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
-      "url": "https://luke8086.dev/neonterm",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
       "rank": 13,
-      "title": "The Apparent End Of The Road For Oracle VirtualBox",
-      "url": "https://www.phoronix.com/news/oracle-virtualbox-apparent-end",
+      "title": "Rewriting Paperback in Rust, mostly by hand",
+      "url": "https://quin.fyi/posts/paperback-rust.html",
       "desc": "",
-      "tag": "综合",
+      "tag": "语言/框架",
       "sources": [
         "lobsters"
       ],
@@ -157,7 +156,7 @@
       "sources": [
         "github"
       ],
-      "score": 44.0
+      "score": 44.1
     },
     {
       "rank": 15,
@@ -168,7 +167,7 @@
       "sources": [
         "github"
       ],
-      "score": 43.2
+      "score": 43.7
     }
   ]
 }
