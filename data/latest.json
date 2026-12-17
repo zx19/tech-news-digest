@@ -1,24 +1,24 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "[GitHub] saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper. - saadkam...",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "github",
+        "lobsters",
         "hackernews"
       ],
       "score": 56.0
     },
     {
       "rank": 2,
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "url": "https://arxiv.org/abs/2612.23815",
-      "desc": "The loader, or dynamic linker, builds a process&#39;s memory image before the program runs. Its work includes mapping shared libraries into memory, resolving symbols and applying relocations. On Unix-",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org",
+      "desc": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone",
       "tag": "综合",
       "sources": [
         "lobsters",
@@ -28,6 +28,18 @@
     },
     {
       "rank": 3,
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters",
+        "hackernews"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 4,
       "title": "[GitHub] walidboulanouar/freefall",
       "url": "https://github.com/walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
@@ -38,22 +50,11 @@
       "score": 50.0
     },
     {
-      "rank": 4,
-      "title": "[GitHub] 51bodila/all-uncensored-ai",
-      "url": "https://github.com/51bodila/all-uncensored-ai",
-      "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "tag": "AI/ML",
-      "sources": [
-        "github"
-      ],
-      "score": 50.0
-    },
-    {
       "rank": 5,
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "desc": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "tag": "AI/ML",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item",
+      "desc": "",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -61,9 +62,9 @@
     },
     {
       "rank": 6,
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
-      "desc": "Micron Technology, Inc. and Apple today announced a set of strategic agreements that expand their long-standing partnership.",
+      "title": "2027 is prime year",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "desc": "Open in Wolfram Cloud ↗ DOWNLOAD-DESKTOP-NOTEBOOK.nb (3.8 MB)",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -72,10 +73,10 @@
     },
     {
       "rank": 7,
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "desc": "",
-      "tag": "AI/ML",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada",
+      "desc": "After nearly 11 years in Canada, Windscribe is leaving. Bill C-22 is now law, and staying would mean weakening the privacy protections our users rely on.",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -83,10 +84,10 @@
     },
     {
       "rank": 8,
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2r/relnotes",
       "desc": "",
-      "tag": "AI/ML",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -94,9 +95,9 @@
     },
     {
       "rank": 9,
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "url": "https://blog.ui.com/article/introducing-unifi-remote",
-      "desc": "Introducing UniFi Remote. Secure screen sharing, remote desktop access, and 4K hardware KVM in one seamless, license-free platform.",
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "desc": "Graphic designer Peiran Tan plumbs the typographic psyche of the celebrated anime franchise.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -105,19 +106,19 @@
     },
     {
       "rank": 10,
-      "title": "Even old CPUs are fast. Stop assuming cryptography is expensive",
-      "url": "https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive",
-      "desc": "",
+      "title": "[GitHub] saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "tag": "综合",
       "sources": [
-        "lobsters"
+        "github"
       ],
-      "score": 47.0
+      "score": 48.0
     },
     {
       "rank": 11,
-      "title": "Some final thoughts for the students in my grad PL class",
-      "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -127,10 +128,10 @@
     },
     {
       "rank": 12,
-      "title": "MNT Research: AI Policy",
-      "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+      "title": "Feed readers have design issues",
+      "url": "https://dynomight.net/feed-readers",
       "desc": "",
-      "tag": "AI/ML",
+      "tag": "综合",
       "sources": [
         "lobsters"
       ],
@@ -138,28 +139,6 @@
     },
     {
       "rank": 13,
-      "title": "Rewriting Paperback in Rust, mostly by hand",
-      "url": "https://quin.fyi/posts/paperback-rust.html",
-      "desc": "",
-      "tag": "语言/框架",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 14,
-      "title": "[GitHub] RitOnchain/awesome-free-ai-apis",
-      "url": "https://github.com/ritonchain/awesome-free-ai-apis",
-      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "tag": "AI/ML",
-      "sources": [
-        "github"
-      ],
-      "score": 44.1
-    },
-    {
-      "rank": 15,
       "title": "[GitHub] ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ace-music/ace-music-v1-flash",
       "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
@@ -167,7 +146,29 @@
       "sources": [
         "github"
       ],
-      "score": 43.7
+      "score": 46.1
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 42.0
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 41.8
     }
   ]
 }
