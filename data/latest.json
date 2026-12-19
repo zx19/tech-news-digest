@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-18",
-  "count": 14,
+  "date": "2026-12-19",
+  "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "url": "https://blog.magnolia-ca.eu/hello",
-      "desc": "Announcing Magnolia, a new public post-quantum certification authority, operated from Europe by Geomys.",
+      "title": "[GitHub] anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "desc": "Contribute to anthropics/rattle development by creating an account on GitHub.",
       "tag": "综合",
       "sources": [
         "hackernews",
-        "lobsters"
+        "github"
       ],
       "score": 56.0
     },
@@ -38,10 +38,10 @@
     },
     {
       "rank": 4,
-      "title": "Show HN: Everything Is Shit Now",
-      "url": "https://enshittification.peng.ly",
-      "desc": "478 price rises, new ads, paywalls, removed features and API lockdowns at 157 big services since 2005, each dated, sourced and archived.",
-      "tag": "综合",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item",
+      "desc": "",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -49,9 +49,9 @@
     },
     {
       "rank": 5,
-      "title": "Long Live Anna's Archive",
-      "url": "https://murugappan.com/long-live-annas-archive",
-      "desc": "One of the greatest treasures of the internet, gone but not forgotten.",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ator",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -60,9 +60,9 @@
     },
     {
       "rank": 6,
-      "title": "IP address retention by ISPs approved in Germany",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "desc": "Schutz des Fernmeldegeheimnisses versus Verfolgung von Verbrechen: Zwischen diesen beiden Polen wird seit mehr als 20 Jahren über die Speicherung sogenannter IP-Adressen diskutiert....",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "desc": "Muse Glimmer 1.5 is our strongest local open model: a 30B model with best-in-class agentic and coding performance for its size, built to run on your machine.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -71,10 +71,10 @@
     },
     {
       "rank": 7,
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks",
-      "desc": "Donât use somebody elseâs score to choose a model.",
-      "tag": "AI/ML",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "desc": "",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -82,8 +82,8 @@
     },
     {
       "rank": 8,
-      "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
-      "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -93,8 +93,8 @@
     },
     {
       "rank": 9,
-      "title": "The irony behind Anna's Archive shutdown",
-      "url": "https://carette.xyz/posts/money_vs_justice",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -104,8 +104,8 @@
     },
     {
       "rank": 10,
-      "title": "8 years with Gleam",
-      "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam",
+      "title": "The irony behind Anna's Archive shutdown",
+      "url": "https://carette.xyz/posts/money_vs_justice",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -126,6 +126,28 @@
     },
     {
       "rank": 12,
+      "title": "Git prepares for its 3.0 release",
+      "url": "https://lwn.net/subscriberlink/1113183/274435b7696666a2",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 13,
+      "title": "[GitHub] jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/nomodem",
+      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 46.9
+    },
+    {
+      "rank": 14,
       "title": "[GitHub] lymvista/DeskDive",
       "url": "https://github.com/lymvista/deskdive",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
@@ -133,21 +155,10 @@
       "sources": [
         "github"
       ],
-      "score": 43.6
+      "score": 46.3
     },
     {
-      "rank": 13,
-      "title": "[GitHub] anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 42.3
-    },
-    {
-      "rank": 14,
+      "rank": 15,
       "title": "[GitHub] azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
@@ -155,7 +166,7 @@
       "sources": [
         "github"
       ],
-      "score": 40.9
+      "score": 45.4
     }
   ]
 }
