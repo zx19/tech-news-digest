@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-20",
-  "count": 15,
+  "date": "2026-12-21",
+  "count": 13,
   "items": [
     {
       "rank": 1,
-      "title": "What code looks like when you're blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "desc": "I write code in Notepad2, listen to it at about 910 words a minute, and picture it in a variety of braille that I",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone",
+      "desc": "A brief story about how a performance investigation in Servo led to a change on the HTML spec.",
       "tag": "综合",
       "sources": [
         "hackernews",
@@ -60,9 +60,9 @@
     },
     {
       "rank": 6,
-      "title": "[GitHub] saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "title": "[GitHub] azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "tag": "综合",
       "sources": [
         "github"
@@ -71,10 +71,10 @@
     },
     {
       "rank": 7,
-      "title": "Block Anthropic traffic from your websites",
-      "url": "https://github.com/lexuge/robotic",
-      "desc": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.",
-      "tag": "综合",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "desc": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -82,9 +82,9 @@
     },
     {
       "rank": 8,
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "url": "https://news.ycombinator.com/item",
-      "desc": "",
+      "title": "Darktable 5.8.0",
+      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released",
+      "desc": "We&rsquo;re proud to announce the new feature release of darktable, 5.8.0! The github release is here: https://github.com/darktable-org/darktable/releases/tag/release-5.8.0. To build from source, do n",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -93,10 +93,10 @@
     },
     {
       "rank": 9,
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "desc": "TypeScript 7.1 adds Content Mappers, a first-party plugin system built directly into tsc for typing non-TS files like SQL, CSS Modules, Vue, and GraphQL.",
-      "tag": "语言/框架",
+      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
+      "desc": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.",
+      "tag": "综合",
       "sources": [
         "hackernews"
       ],
@@ -104,10 +104,10 @@
     },
     {
       "rank": 10,
-      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-      "desc": "",
-      "tag": "云原生",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "desc": "The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -115,9 +115,9 @@
     },
     {
       "rank": 11,
-      "title": "Adobe Must Die",
-      "url": "https://www.youtube.com/watch",
-      "desc": "",
+      "title": "I want to write good documentation, how do I become a better technical writer?",
+      "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
+      "desc": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it.\nI'd like to improve however and I hope some of you know of any good tut",
       "tag": "综合",
       "sources": [
         "lobsters"
@@ -126,8 +126,8 @@
     },
     {
       "rank": 12,
-      "title": "Are we over Electron yet?",
-      "url": "https://areweoverelectronyet.com",
+      "title": "We have protobuf at home",
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -137,30 +137,8 @@
     },
     {
       "rank": 13,
-      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 14,
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 15,
-      "title": "Brilliant Computer Chip Diné Weaving",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc",
       "desc": "",
       "tag": "综合",
       "sources": [
