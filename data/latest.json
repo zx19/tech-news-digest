@@ -1,32 +1,9 @@
 {
-  "date": "2026-12-21",
-  "count": 13,
+  "date": "2026-12-22",
+  "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone",
-      "desc": "A brief story about how a performance investigation in Servo led to a change on the HTML spec.",
-      "tag": "综合",
-      "sources": [
-        "hackernews",
-        "lobsters"
-      ],
-      "score": 56.0
-    },
-    {
-      "rank": 2,
-      "title": "[GitHub] walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 3,
       "title": "[GitHub] anthropics/rattle",
       "url": "https://github.com/anthropics/rattle",
       "desc": "",
@@ -37,7 +14,7 @@
       "score": 50.0
     },
     {
-      "rank": 4,
+      "rank": 2,
       "title": "[GitHub] the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
@@ -48,7 +25,7 @@
       "score": 50.0
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "[GitHub] jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/nomodem",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
@@ -59,21 +36,32 @@
       "score": 50.0
     },
     {
-      "rank": 6,
-      "title": "[GitHub] azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "rank": 4,
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org",
+      "desc": "Explore Linux downloads and device support for Apple Silicon Macs. Windows support is coming soon.",
       "tag": "综合",
       "sources": [
-        "github"
+        "hackernews"
       ],
       "score": 50.0
     },
     {
-      "rank": 7,
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "desc": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "rank": 5,
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "desc": "Endometriosis is an enigmatic disease affecting approximately 10% of the population. This unique disease is often chronic and characterized by inflammation. Even though endometriosis and its related..",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01mae52zvhw781p059b8jc3b27",
+      "desc": "",
       "tag": "AI/ML",
       "sources": [
         "hackernews"
@@ -81,10 +69,21 @@
       "score": 50.0
     },
     {
+      "rank": 7,
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com",
+      "desc": "Build on the Bosch Home Comfort Group Platform.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
       "rank": 8,
-      "title": "Darktable 5.8.0",
-      "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released",
-      "desc": "We&rsquo;re proud to announce the new feature release of darktable, 5.8.0! The github release is here: https://github.com/darktable-org/darktable/releases/tag/release-5.8.0. To build from source, do n",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "desc": "Shared via Claude, an AI assistant from Anthropic",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -93,31 +92,31 @@
     },
     {
       "rank": 9,
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
-      "desc": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world.",
-      "tag": "综合",
+      "title": "AI in programming languages theory: a position paper",
+      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
+      "desc": "",
+      "tag": "AI/ML",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 10,
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "desc": "The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.",
-      "tag": "AI/ML",
+      "title": "Apple has a private CSS property to add Liquid Glass effects to web content",
+      "url": "https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content",
+      "desc": "",
+      "tag": "综合",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 11,
-      "title": "I want to write good documentation, how do I become a better technical writer?",
-      "url": "https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i",
-      "desc": "As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it.\nI'd like to improve however and I hope some of you know of any good tut",
+      "title": "The Death of Flash",
+      "url": "https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "lobsters"
@@ -126,8 +125,8 @@
     },
     {
       "rank": 12,
-      "title": "We have protobuf at home",
-      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home",
+      "title": "The Joy of Missing Out",
+      "url": "https://luminousmen.com/post/the-joy-of-missing-out",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -137,14 +136,36 @@
     },
     {
       "rank": 13,
-      "title": "yubikey-agent, Now with Post-Quantum SSH Keys",
-      "url": "https://words.filippo.io/yubikey-agent-pqc",
+      "title": "Investigating Pangram's false positives and building my own AI detector",
+      "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
       "desc": "",
-      "tag": "综合",
+      "tag": "AI/ML",
       "sources": [
         "lobsters"
       ],
       "score": 47.0
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+      "url": "https://github.com/guangyiding/oppo-pad-mini-macos-release",
+      "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 44.7
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] Bndrwe/bob",
+      "url": "https://github.com/bndrwe/bob",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 43.9
     }
   ]
 }
