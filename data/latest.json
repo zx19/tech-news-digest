@@ -1,17 +1,18 @@
 {
-  "date": "2026-12-23",
-  "count": 15,
+  "date": "2026-12-24",
+  "count": 13,
   "items": [
     {
       "rank": 1,
-      "title": "[GitHub] anthropics/rattle",
-      "url": "https://github.com/anthropics/rattle",
-      "desc": "",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica",
+      "desc": "a portable operating system that runs inside a font",
       "tag": "综合",
       "sources": [
-        "github"
+        "hackernews",
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 56.0
     },
     {
       "rank": 2,
@@ -26,20 +27,9 @@
     },
     {
       "rank": 3,
-      "title": "[GitHub] jonathanmuller/NoModem",
-      "url": "https://github.com/jonathanmuller/nomodem",
-      "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 4,
-      "title": "Undocumented Hacker News Features",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "desc": "Some of the hidden norms about Hacker News not otherwise covered in the Guidelines and the FAQ. - minimaxir/hacker-news-undocumented",
+      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "desc": "The much-discussed Meta glasses are banned in the Netherlands effective immediately. This was the ruling of the Amsterdam District Court in the preliminary injunction proceedings filed by Offlimits an",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -47,10 +37,10 @@
       "score": 50.0
     },
     {
-      "rank": 5,
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item",
-      "desc": "",
+      "rank": 4,
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "desc": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
       "tag": "AI/ML",
       "sources": [
         "hackernews"
@@ -58,10 +48,21 @@
       "score": 50.0
     },
     {
+      "rank": 5,
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
       "rank": 6,
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "desc": "Get started with the Kimi K3.2 Flash API: a fast, cost-efficient model for everyday work with reasoning effort, streaming, vision input, tool calling, and a 1M-token context window.",
+      "title": "Sale of Meta glasses banned in the Netherlands",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -70,30 +71,30 @@
     },
     {
       "rank": 7,
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/anthropic-announces-claude-5-6-kills-guaranteed-json-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "desc": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange ",
-      "tag": "AI/ML",
+      "title": "[GitHub] 21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "tag": "综合",
       "sources": [
-        "hackernews"
+        "github"
       ],
-      "score": 50.0
+      "score": 47.2
     },
     {
       "rank": 8,
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/utm/releases/tag/v5.0.8",
-      "desc": "Highlights (macOS) DirectX graphics support for Windows: Modern accelerated graphics for Windows 11 is now available on UTM for the first time. The driver is still experimental and games compatibi...",
+      "title": "Futhark 1.0 released",
+      "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 9,
-      "title": "The Rising Cost of Securing hyper",
-      "url": "https://seanmonstar.com/blog/rising-cost-of-hyper-security",
+      "title": "What the hell happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -103,10 +104,10 @@
     },
     {
       "rank": 10,
-      "title": "Please just email me security reports",
-      "url": "https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports",
-      "desc": "Quick reminder. My profile and our repo's SECURITY.txt have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a sharp increase in reports t",
-      "tag": "AI/ML",
+      "title": "Gram 3.8.0 released",
+      "url": "https://gram-editor.com/posts/release-3.8.0",
+      "desc": "",
+      "tag": "综合",
       "sources": [
         "lobsters"
       ],
@@ -114,39 +115,6 @@
     },
     {
       "rank": 11,
-      "title": "Spritely Goblins v0.19.0: End-to-end encrypted relays",
-      "url": "https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 12,
-      "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-      "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 13,
-      "title": "AI in programming languages theory: a position paper",
-      "url": "https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf",
-      "desc": "",
-      "tag": "AI/ML",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 14,
       "title": "[GitHub] Bndrwe/bob",
       "url": "https://github.com/bndrwe/bob",
       "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
@@ -154,18 +122,29 @@
       "sources": [
         "github"
       ],
-      "score": 45.1
+      "score": 46.3
     },
     {
-      "rank": 15,
-      "title": "[GitHub] 21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "rank": 12,
+      "title": "[GitHub] Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/taichu-ai/zdtaichu5.1-4b",
+      "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 42.6
+    },
+    {
+      "rank": 13,
+      "title": "[GitHub] PycKamil/skyfall",
+      "url": "https://github.com/pyckamil/skyfall",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "tag": "综合",
       "sources": [
         "github"
       ],
-      "score": 45.0
+      "score": 42.5
     }
   ]
 }
