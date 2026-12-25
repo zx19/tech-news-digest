@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-24",
-  "count": 13,
+  "date": "2026-12-25",
+  "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica",
-      "desc": "a portable operating system that runs inside a font",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "desc": "",
       "tag": "综合",
       "sources": [
         "hackernews",
@@ -16,6 +16,18 @@
     },
     {
       "rank": 2,
+      "title": "Ruby 4.1.0 Released",
+      "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released",
+      "desc": "We are pleased to announce the release of Ruby 4.1.0. Ruby 4.1 makes ZJIT faster, Lower memory usage, supports post-quantum cryptography in OpenSSL and RubyG...",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 55.4
+    },
+    {
+      "rank": 3,
       "title": "[GitHub] the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
@@ -26,21 +38,10 @@
       "score": 50.0
     },
     {
-      "rank": 3,
-      "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "desc": "The much-discussed Meta glasses are banned in the Netherlands effective immediately. This was the ruling of the Amsterdam District Court in the preliminary injunction proceedings filed by Offlimits an",
-      "tag": "综合",
-      "sources": [
-        "hackernews"
-      ],
-      "score": 50.0
-    },
-    {
       "rank": 4,
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "desc": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
+      "title": "The Grug Brained Developer",
+      "url": "https://grugbrain.dev",
+      "desc": "",
       "tag": "AI/ML",
       "sources": [
         "hackernews"
@@ -49,8 +50,8 @@
     },
     {
       "rank": 5,
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -60,10 +61,10 @@
     },
     {
       "rank": 6,
-      "title": "Sale of Meta glasses banned in the Netherlands",
-      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-      "desc": "",
-      "tag": "综合",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "desc": "âWeâre in coalition-building mode,â one advocate said.",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -78,10 +79,43 @@
       "sources": [
         "github"
       ],
-      "score": 47.2
+      "score": 48.5
     },
     {
       "rank": 8,
+      "title": "[GitHub] yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 47.5
+    },
+    {
+      "rank": 9,
+      "title": "Happy Holidays to you and all of your folks",
+      "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+      "desc": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect.\nLet's spice it up a bit this year for some extra solidarity. Who do you want to send some",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "I Got an E-Ink Keychain Thing",
+      "url": "https://abhi.now/blog/an-eink-keychain-thing",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
       "title": "Futhark 1.0 released",
       "url": "https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html",
       "desc": "",
@@ -92,51 +126,29 @@
       "score": 47.0
     },
     {
-      "rank": 9,
-      "title": "What the hell happened to SkyMall's IP addresses?",
-      "url": "https://quin.fyi/posts/skymall.html",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 10,
-      "title": "Gram 3.8.0 released",
-      "url": "https://gram-editor.com/posts/release-3.8.0",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 11,
-      "title": "[GitHub] Bndrwe/bob",
-      "url": "https://github.com/bndrwe/bob",
-      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 46.3
-    },
-    {
       "rank": 12,
-      "title": "[GitHub] Taichu-AI/ZDTaichu5.1-4B",
-      "url": "https://github.com/taichu-ai/zdtaichu5.1-4b",
-      "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
-      "tag": "AI/ML",
+      "title": "IRC docs and links",
+      "url": "https://ircdocs.horse",
+      "desc": "",
+      "tag": "综合",
       "sources": [
-        "github"
+        "lobsters"
       ],
-      "score": 42.6
+      "score": 47.0
     },
     {
       "rank": 13,
+      "title": "My vibe-coded Go WiFi supplicant gets me online",
+      "url": "https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant",
+      "desc": "",
+      "tag": "语言/框架",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 14,
       "title": "[GitHub] PycKamil/skyfall",
       "url": "https://github.com/pyckamil/skyfall",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
@@ -144,7 +156,18 @@
       "sources": [
         "github"
       ],
-      "score": 42.5
+      "score": 43.5
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] cvhris144/uncensored-ai-photo-video-generators",
+      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
+      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+      "tag": "AI/ML",
+      "sources": [
+        "github"
+      ],
+      "score": 42.3
     }
   ]
 }
