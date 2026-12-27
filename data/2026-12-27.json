@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-27",
+  "count": 15,
+  "items": [
+    {
+      "rank": 1,
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 2,
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview",
+      "desc": "Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.",
+      "tag": "综合",
+      "sources": [
+        "hackernews",
+        "lobsters"
+      ],
+      "score": 56.0
+    },
+    {
+      "rank": 3,
+      "title": "[GitHub] fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "[GitHub] yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "[GitHub] 21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "desc": "SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previ",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "desc": "I just wanted to automate a site. I ended up studying how we move a mouse, and everything the browser says about us behind our back.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 8,
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0",
+      "desc": "dav1d 1.6.0 &#39;Concorde&#39; opens a new series: a mostly lock-free task scheduler, leaner frame threading, less memory, faster film grain, and a long list of fixes.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 9,
+      "title": "conflagrate.software",
+      "url": "https://conflagrate.software",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "40C3: Model Citizens Streaming",
+      "url": "https://streaming.media.ccc.de/40c3",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "\"Goodbye, World!\" A funeral for coding",
+      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://alexwlchan.net/2026/static-git",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 13,
+      "title": "Glibc cbrt is not monotonic",
+      "url": "https://nick-black.com/dankwiki/index.php/glibc_cbrt_is_not_monotonic",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "desc": "A code-first film studio written in Blood",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 46.8
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 43.6
+    }
+  ]
+}
