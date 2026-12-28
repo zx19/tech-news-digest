@@ -1,69 +1,68 @@
 {
-  "date": "2026-12-27",
-  "count": 15,
+  "date": "2026-12-28",
+  "count": 10,
   "items": [
     {
       "rank": 1,
-      "title": "Asahi Linux Progress Linux 7.4",
-      "url": "https://asahilinux.org/2026/12/progress-report-7-4",
-      "desc": "",
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "desc": "OpenSSH release notes",
       "tag": "综合",
       "sources": [
-        "hackernews",
-        "lobsters"
+        "lobsters",
+        "hackernews"
       ],
       "score": 56.0
     },
     {
       "rank": 2,
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview",
-      "desc": "Presenting a novel algorithm that allows filling of arbitrary shapes with interlocking, procedurally generated floral patterns, with application in typography.",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "desc": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. - fournarin/claymation",
       "tag": "综合",
       "sources": [
-        "hackernews",
-        "lobsters"
+        "hackernews"
       ],
-      "score": 56.0
+      "score": 50.0
     },
     {
       "rank": 3,
-      "title": "[GitHub] fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "github"
+        "hackernews"
       ],
       "score": 50.0
     },
     {
       "rank": 4,
-      "title": "[GitHub] yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "github"
+        "hackernews"
       ],
       "score": 50.0
     },
     {
       "rank": 5,
-      "title": "[GitHub] 21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "github"
+        "hackernews"
       ],
       "score": 50.0
     },
     {
       "rank": 6,
-      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "url": "https://eprint.iacr.org/2026/3595",
-      "desc": "SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previ",
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp",
+      "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -72,31 +71,31 @@
     },
     {
       "rank": 7,
-      "title": "I spent 4 days trying to fake a human mouse",
-      "url": "https://sylvestre.dev/blog/human-mouse-movement",
-      "desc": "I just wanted to automate a site. I ended up studying how we move a mouse, and everything the browser says about us behind our back.",
+      "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+      "url": "https://blog.hboeck.de/archives/911-insecure-rsa-keys-in-chinas-passport-issuing-certificates.html",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 8,
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0",
-      "desc": "dav1d 1.6.0 &#39;Concorde&#39; opens a new series: a mostly lock-free task scheduler, leaner frame threading, less memory, faster film grain, and a long list of fixes.",
+      "title": "30 years on Linux, and where I'm going from there",
+      "url": "https://chronicles.mad-scientist.club/tales/xxx",
+      "desc": "",
       "tag": "综合",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 9,
-      "title": "conflagrate.software",
-      "url": "https://conflagrate.software",
-      "desc": "",
+      "title": "youre telling me a QR coded this?",
+      "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
+      "desc": "By @rebane2001\nComments",
       "tag": "综合",
       "sources": [
         "lobsters"
@@ -105,69 +104,14 @@
     },
     {
       "rank": 10,
-      "title": "40C3: Model Citizens Streaming",
-      "url": "https://streaming.media.ccc.de/40c3",
-      "desc": "",
-      "tag": "AI/ML",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 11,
-      "title": "\"Goodbye, World!\" A funeral for coding",
-      "url": "https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding",
+      "title": "Game of Trees moves into OpenBSD base, port removed",
+      "url": "https://www.undeadly.org/cgi",
       "desc": "",
       "tag": "综合",
       "sources": [
         "lobsters"
       ],
       "score": 47.0
-    },
-    {
-      "rank": 12,
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://alexwlchan.net/2026/static-git",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 13,
-      "title": "Glibc cbrt is not monotonic",
-      "url": "https://nick-black.com/dankwiki/index.php/glibc_cbrt_is_not_monotonic",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 14,
-      "title": "[GitHub] anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "desc": "A code-first film studio written in Blood",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 46.8
-    },
-    {
-      "rank": 15,
-      "title": "[GitHub] context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 43.6
     }
   ]
 }
