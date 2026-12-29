@@ -1,47 +1,46 @@
 {
-  "date": "2026-12-28",
-  "count": 10,
+  "date": "2026-12-29",
+  "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "OpenSSH 10.7",
-      "url": "https://www.openssh.org/releasenotes.html",
-      "desc": "OpenSSH release notes",
+      "title": "[GitHub] fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "tag": "综合",
       "sources": [
-        "lobsters",
-        "hackernews"
+        "github"
       ],
-      "score": 56.0
+      "score": 50.0
     },
     {
       "rank": 2,
-      "title": "Claymation with Three.js",
-      "url": "https://github.com/fournarin/claymation",
-      "desc": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. - fournarin/claymation",
+      "title": "[GitHub] yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "tag": "综合",
       "sources": [
-        "hackernews"
+        "github"
       ],
       "score": 50.0
     },
     {
       "rank": 3,
-      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
-      "desc": "",
+      "title": "[GitHub] anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "desc": "A code-first film studio written in Blood",
       "tag": "综合",
       "sources": [
-        "hackernews"
+        "github"
       ],
       "score": 50.0
     },
     {
       "rank": 4,
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "desc": "",
-      "tag": "综合",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "desc": "Security teams recently identified unauthorized external access to a standalone testing environment. Here&#x27;s what we know.",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -49,10 +48,10 @@
     },
     {
       "rank": 5,
-      "title": "Writing Leads to Thinking",
-      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010",
-      "desc": "",
-      "tag": "综合",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/new-playstation-privacy-policy-lets-sony-train-ai-on-personal-data-with-no-opt-out.1488073.0.html",
+      "desc": "Sony has updated the PlayStation Privacy Policy to say it may use players&#039; personal information to train AI and machine learning models. The rules took effect in late September, yet many users we",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -60,10 +59,10 @@
     },
     {
       "rank": 6,
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp",
-      "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
-      "tag": "综合",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "desc": "Contribute to constantterm/gln development by creating an account on GitHub.",
+      "tag": "AI/ML",
       "sources": [
         "hackernews"
       ],
@@ -71,6 +70,72 @@
     },
     {
       "rank": 7,
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 8,
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "desc": "Venus has sparked centuries of confusion—from Napoleon-era crowds to WWII defenses. TXST astronomer Donald Olson uncovers these cases in Sky &amp; Telescope (May 2026).",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 9,
+      "title": "[GitHub] context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 49.2
+    },
+    {
+      "rank": 10,
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7ha4yy04_x%40devuan",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "Why is everyone excited to be unemployed?",
+      "url": "https://foal.neocities.org/post/llm_programming",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "Why you can't just run a newer OS on your phone (or: Device trees considered harmful)",
+      "url": "https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 13,
       "title": "Insecure RSA Keys in China's Passport-issuing certificates",
       "url": "https://blog.hboeck.de/archives/911-insecure-rsa-keys-in-chinas-passport-issuing-certificates.html",
       "desc": "",
@@ -81,9 +146,9 @@
       "score": 47.0
     },
     {
-      "rank": 8,
-      "title": "30 years on Linux, and where I'm going from there",
-      "url": "https://chronicles.mad-scientist.club/tales/xxx",
+      "rank": 14,
+      "title": "HTML Cheat Sheet",
+      "url": "https://syntaxsimplified.com/cheatsheet/html/hypertext_markup_language.html",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -92,26 +157,15 @@
       "score": 47.0
     },
     {
-      "rank": 9,
-      "title": "youre telling me a QR coded this?",
-      "url": "https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this",
-      "desc": "By @rebane2001\nComments",
-      "tag": "综合",
+      "rank": 15,
+      "title": "[GitHub] User-fpj/-NSFW-AI-Image-Video-Generator",
+      "url": "https://github.com/user-fpj/-nsfw-ai-image-video-generator",
+      "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right",
+      "tag": "AI/ML",
       "sources": [
-        "lobsters"
+        "github"
       ],
-      "score": 47.0
-    },
-    {
-      "rank": 10,
-      "title": "Game of Trees moves into OpenBSD base, port removed",
-      "url": "https://www.undeadly.org/cgi",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
+      "score": 44.9
     }
   ]
 }
