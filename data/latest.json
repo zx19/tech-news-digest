@@ -1,43 +1,21 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "count": 15,
   "items": [
     {
       "rank": 1,
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "desc": "Any user on most Linux systems could pick the character set su uses for errors. It led to root (CVE-2026-136270). glibc fixed it on December 8, 2026.",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "desc": "Last Updated: December 30, 2026 NIST approves cryptographic algorithms, key sizes and other parameters for specific uses, and sets the dates when an approval ends. This page gives the current status o",
       "tag": "综合",
       "sources": [
-        "lobsters",
-        "hackernews"
+        "hackernews",
+        "lobsters"
       ],
       "score": 56.0
     },
     {
       "rank": 2,
-      "title": "[GitHub] fursonek/smooth",
-      "url": "https://github.com/fursonek/smooth",
-      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 3,
-      "title": "[GitHub] yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "tag": "综合",
-      "sources": [
-        "github"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 4,
       "title": "[GitHub] anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
@@ -48,7 +26,7 @@
       "score": 50.0
     },
     {
-      "rank": 5,
+      "rank": 3,
       "title": "[GitHub] context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
@@ -59,9 +37,31 @@
       "score": 50.0
     },
     {
+      "rank": 4,
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/davidbellamy/claude-sift-beacon-evidence",
+      "desc": "Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
       "rank": 6,
-      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "url": "https://news.ycombinator.com/item",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
       "desc": "",
       "tag": "综合",
       "sources": [
@@ -71,31 +71,9 @@
     },
     {
       "rank": 7,
-      "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns",
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item",
       "desc": "",
-      "tag": "安全",
-      "sources": [
-        "hackernews"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 8,
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "url": "https://arxiv.org/abs/2612.42643",
-      "desc": "We describe Unute, the first formally verified WebAssembly (Wasm) compiler. Wasm is widely used as an intermediate language for isolation: systems ranging from Firefox to Akamai&#39;s serverless platf",
-      "tag": "语言/框架",
-      "sources": [
-        "hackernews"
-      ],
-      "score": 50.0
-    },
-    {
-      "rank": 9,
-      "title": "Beating Neural Nets with Code",
-      "url": "https://trinkle23897.github.io/beating-neural-nets",
-      "desc": "No neural nets. Nearly 10 points ahead of AlexNet on ImageNet.",
       "tag": "综合",
       "sources": [
         "hackernews"
@@ -103,18 +81,73 @@
       "score": 50.0
     },
     {
+      "rank": 8,
+      "title": "[GitHub] zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 47.7
+    },
+    {
+      "rank": 9,
+      "title": "[GitHub] everettjf/PocketNT",
+      "url": "https://github.com/everettjf/pocketnt",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 47.2
+    },
+    {
       "rank": 10,
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "url": "https://twitter.com/georgelubaretsi/status/2138044288638337072",
+      "title": "I send HTML email, and you probably should, too",
+      "url": "https://roblillack.net/write-html-email",
       "desc": "",
       "tag": "AI/ML",
       "sources": [
-        "hackernews"
+        "lobsters"
       ],
-      "score": 50.0
+      "score": 47.0
     },
     {
       "rank": 11,
+      "title": "I just stole $960 from the lemmy.1095.me spambots",
+      "url": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "Please Do Not Install Code Generated By LLMs Into GNU Packages",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "desc": "I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org othe",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 13,
+      "title": "Lobsters Interview with Doug Moen",
+      "url": "https://alexalejandre.com/interviews/doug-moen",
+      "desc": "@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed:\n\nhow comput",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 14,
       "title": "Banning ZeroVer and verifying SemVer | Gleam v1.20.0",
       "url": "https://gleam.run/news/banning-zerover-and-verifying-semver",
       "desc": "",
@@ -125,48 +158,15 @@
       "score": 47.0
     },
     {
-      "rank": 12,
-      "title": "Upgrading SSH keys",
-      "url": "https://hugovk.dev/blog/2026/upgrading-ssh-keys",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 13,
-      "title": "I'm Leaving GitHub, Personally",
-      "url": "https://matthewsanabria.com/posts/leaving-github-personally",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
-      "rank": 14,
-      "title": "The story of my reward check from Don Knuth",
-      "url": "https://mathstodon.xyz/@byorgey/117673139818437657",
-      "desc": "",
-      "tag": "综合",
-      "sources": [
-        "lobsters"
-      ],
-      "score": 47.0
-    },
-    {
       "rank": 15,
-      "title": "[GitHub] zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "title": "[GitHub] DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/deadinternetstudios/wet-pixels",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "tag": "综合",
       "sources": [
         "github"
       ],
-      "score": 45.1
+      "score": 45.7
     }
   ]
 }
