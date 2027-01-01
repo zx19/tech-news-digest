@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-01",
+  "count": 15,
+  "items": [
+    {
+      "rank": 1,
+      "title": "[GitHub] zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 2,
+      "title": "[GitHub] everettjf/PocketNT",
+      "url": "https://github.com/everettjf/pocketnt",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 3,
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 4,
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "desc": "I was looking into what Codex sends from a local workspace after a coding task, particularly when analytics is disabled. I came across the November independent Codex audit, which identified a Git d...",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 5,
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org",
+      "desc": "Keep what you read. Share what you keep.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 6,
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana",
+      "desc": "Tons of the chemical — used in making plastics — were released upstream of where about a million Louisianans get their drinking water.",
+      "tag": "综合",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 7,
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "hackernews"
+      ],
+      "score": 50.0
+    },
+    {
+      "rank": 8,
+      "title": "[GitHub] DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/deadinternetstudios/wet-pixels",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 49.9
+    },
+    {
+      "rank": 9,
+      "title": "The Mac I Want is Linux",
+      "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 10,
+      "title": "I send HTML email, and you probably should, too",
+      "url": "https://roblillack.net/write-html-email",
+      "desc": "",
+      "tag": "AI/ML",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 11,
+      "title": "What are you doing this weekend?",
+      "url": "https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend",
+      "desc": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback.\nPlease keep in mind it’s more than OK to do nothing at all too!",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 12,
+      "title": "Sysadmins: Just use RSA-4096 and stop caring",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 13,
+      "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
+      "url": "https://mstdn.ca/@jmcneill/117878391142282560",
+      "desc": "Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress.  Here he demo's hardware 3d acceleration and the ability to play ioquake3.\nComments",
+      "tag": "综合",
+      "sources": [
+        "lobsters"
+      ],
+      "score": 47.0
+    },
+    {
+      "rank": 14,
+      "title": "[GitHub] NarYuki/Droidmony",
+      "url": "https://github.com/naryuki/droidmony",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 45.7
+    },
+    {
+      "rank": 15,
+      "title": "[GitHub] constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "desc": "",
+      "tag": "综合",
+      "sources": [
+        "github"
+      ],
+      "score": 44.3
+    }
+  ]
+}
